@@ -9,7 +9,7 @@ def solve():
     for i in range(n):
         print(x * (x + 2) , end = ' ')
         x = x + 2
-    print();
+    print()
 t = 1  
 t = int(input())
 for _ in range(t):
