@@ -25,7 +25,6 @@ int C (int n,int k){
 const int INF = 1e18;
 main(){
     cin.tie(0)->sync_with_stdio(false);
-    init();
     int n,l,r; cin>>n>>l>>r;
     int sz = r-l+1;
     vector<int> cnt(3 , sz/3);
